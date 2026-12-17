@@ -32,21 +32,26 @@ The platform integrates Ollama with the Qwen 2.5:3b model to provide AI-powered 
 - Ollama
 - Qwen 2.5:3b
 
+
 ## 💻 Installation and Setup
 
 ### 1. Clone the Repository
 
+```bash
 git clone https://github.com/amolgaikwad1721/NEXORA-AI-Enterprise-Intelligence-Platform.git
-
+```
 
 ### 2. Open Project Folder
 
+```bash
 cd NEXORA-AI-Enterprise-Intelligence-Platform
 ```
 
 ### 3. Install Dependencies
 
+```bash
 pip install -r requirements.txt
+```
 
 ### 4. Install AI Model
 
