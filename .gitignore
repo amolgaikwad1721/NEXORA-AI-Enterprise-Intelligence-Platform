@@ -1,0 +1,28 @@
+# Python files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+app_backup.py
+app_before_auto_email.py
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# IDE files
+.vscode/
+
+# Temporary files
+*.log
