@@ -33,6 +33,7 @@ The platform integrates Ollama with the Qwen 2.5:3b model to provide AI-powered 
 - Qwen 2.5:3b
 
 
+
 ## 💻 Installation and Setup
 
 ### 1. Clone the Repository
@@ -72,8 +73,7 @@ python app.py
 ```text
 http://127.0.0.1:5000
 ```
-
-## 📧 Email Configuration
+📧 Email Configuration
 
 Configure the following environment variables for email alerts:
 
