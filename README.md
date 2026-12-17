@@ -36,9 +36,8 @@ The platform integrates Ollama with the Qwen 2.5:3b model to provide AI-powered 
 
 ### 1. Clone the Repository
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
+git clone https://github.com/amolgaikwad1721/NEXORA-AI-Enterprise-Intelligence-Platform.git
+
 
 ### 2. Open Project Folder
 
@@ -48,9 +47,7 @@ cd NEXORA_AI
 
 ### 3. Install Dependencies
 
-```bash
-pip install flask requests
-```
+pip install -r requirements.txt
 
 ### 4. Install AI Model
 
