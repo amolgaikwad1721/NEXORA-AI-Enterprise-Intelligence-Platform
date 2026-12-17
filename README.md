@@ -41,8 +41,7 @@ git clone https://github.com/amolgaikwad1721/NEXORA-AI-Enterprise-Intelligence-P
 
 ### 2. Open Project Folder
 
-```bash
-cd NEXORA_AI
+cd NEXORA-AI-Enterprise-Intelligence-Platform
 ```
 
 ### 3. Install Dependencies
